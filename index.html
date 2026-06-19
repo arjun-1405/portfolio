@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Arjun A | EEE Student & IoT Developer</title>
+
+<meta name="description"
+content="Arjun A Portfolio - Electrical and Electronics Engineering Student, IoT Developer and Embedded Systems Enthusiast">
+<meta name="keywords"
+content="Arjun A, Portfolio, IoT, ESP32, Arduino, EEE, Chennai">
+<meta name="author" content="Arjun A">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="icon" href="assets/images/favicon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="noise"></div>
+<div class="spotlight"></div>
+<div class="cursor-glow"></div>
+<div class="bg-glow glow-1"></div>
+<div class="bg-glow glow-2"></div>
+
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<!-- ============ COMIC LOADER ============ -->
+<div id="loader">
+
+    <div class="loader-halftone"></div>
+
+    <div class="bolt bolt-left">⚡</div>
+    <div class="bolt bolt-right">⚡</div>
+
+    <div class="loader-burst">
+        <span class="loader-burst-text">AA</span>
+    </div>
+
+    <div class="loader-text">LOADING<span class="loader-dots"><span>.</span><span>.</span><span>.</span></span></div>
+
+    <div class="loader-bar-track">
+        <div class="loader-bar-fill" id="loaderBarFill"></div>
+    </div>
+
+    <div class="loader-percent" id="loaderPercent">0%</div>
+
+</div>
+
+<header>
+
+    <div class="logo">AA</div>
+
+    <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+    </button>
+
+    <nav id="navMenu">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#journey" class="nav-link">Journey</a>
+        <a href="#certificates" class="nav-link">Certificates</a>
+        <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+
+</header>
+
+<section id="home" class="hero">
+
+    <div class="hero-left">
+
+        <p class="intro">HELLO, I'M</p>
+
+        <h1>ARJUN A</h1>
+
+        <h2>Electrical & Electronics Engineering Student</h2>
+
+        <p class="hero-subtitle">
+            IoT Developer • Embedded Systems Enthusiast • Software Engineering Aspirant
+        </p>
+
+        <p class="description">
+            <span id="typing"></span><span class="type-cursor">|</span>
+        </p>
+
+        <div class="hero-info">
+            <div class="info-card">📍 Chennai, India</div>
+            <div class="info-card">🎓 S.A. Engineering College</div>
+            <div class="info-card">📊 CGPA: 7.76</div>
+            <div class="info-card">🚀 Graduating: 2027</div>
+        </div>
+
+        <div class="hero-buttons">
+            <a href="#projects" class="btn-red">View Projects</a>
+            <a href="assets/resume/Arjun_Resume.pdf"
+               target="_blank"
+               download
+               class="btn-outline">
+                📄 Download Resume
+            </a>
+        </div>
+
+    </div>
+
+    <div class="hero-right">
+
+        <div class="speech-bubble">
+            Bridging hardware &amp; software,<br>one volt at a time!
+        </div>
+
+        <div class="avatar-wrap">
+            <div class="avatar-burst"></div>
+            <div class="avatar"><span>ARJUN</span></div>
+        </div>
+
+    </div>
+
+</section>
+
+<div class="divider"></div>
+
+<section id="about" class="about reveal">
+
+    <div class="section-header">
+        <h2>About Me</h2>
+        <p>A quick look at who I am and where I've worked.</p>
+    </div>
+
+    <div class="about-container">
+
+        <div class="about-left">
+
+            <div class="about-card">
+                <h3>Who Am I?</h3>
+                <p>
+                    I am Arjun A, a third-year Electrical and Electronics Engineering
+                    student at S.A. Engineering College with a strong interest in
+                    IoT systems, embedded technologies, software development,
+                    and intelligent engineering solutions. My goal is to bridge
+                    hardware and software to build impactful real-world applications.
+                </p>
+            </div>
+
+            <div class="about-card">
+                <h3>Languages</h3>
+                <ul>
+                    <li>Tamil — Native</li>
+                    <li>English — Fluent</li>
+                    <li>Malayalam — Conversational</li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="experience-showcase">
+
+            <h3 class="experience-title">Industry Experience</h3>
+
+            <div class="experience-card">
+                <div class="experience-icon">🏭</div>
+                <div class="experience-content">
+                    <h4>LG Electronics</h4>
+                    <span>Electrical Engineering Intern</span>
+                    <p>
+                        Worked with industrial electrical systems, maintenance
+                        workflows, troubleshooting techniques, and split AC
+                        installation procedures.
+                    </p>
+                </div>
+            </div>
+
+            <div class="experience-card">
+                <div class="experience-icon">🚆</div>
+                <div class="experience-content">
+                    <h4>Southern Railway</h4>
+                    <span>Implant Training — Royapuram Division</span>
+                    <p>
+                        Studied traction systems, railway electrical infrastructure,
+                        maintenance operations, and power distribution systems.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="stats" class="stats reveal">
+
+    <div class="stats-container">
+        <div class="stat-box">
+            <h3 class="counter" data-target="24">0</h3>
+            <p>Certifications</p>
+        </div>
+        <div class="stat-box">
+            <h3 class="counter" data-target="4">0</h3>
+            <p>Projects</p>
+        </div>
+        <div class="stat-box">
+            <h3 class="counter" data-target="2">0</h3>
+            <p>Industry Trainings</p>
+        </div>
+        <div class="stat-box">
+            <h3 class="counter" data-target="3">0</h3>
+            <p>Languages</p>
+        </div>
+    </div>
+
+</section>
+
+<div class="divider"></div>
+
+<section id="skills" class="skills reveal">
+
+    <div class="section-header">
+        <h2>Technical Skills</h2>
+        <p>Technologies, tools, and platforms I work with.</p>
+    </div>
+
+    <div class="skills-container">
+
+        <div class="skill-card">
+            <h3>Programming</h3>
+
+            <div class="skill">
+                <span><b>Java</b><b>Intermediate</b></span>
+                <div class="skill-bar"><div class="skill-fill" data-width="65%"></div></div>
+            </div>
+
+            <div class="skill">
+                <span><b>Python</b><b>Intermediate</b></span>
+                <div class="skill-bar"><div class="skill-fill" data-width="65%"></div></div>
+            </div>
+
+            <div class="skill">
+                <span><b>SQL</b><b>Intermediate</b></span>
+                <div class="skill-bar"><div class="skill-fill" data-width="65%"></div></div>
+            </div>
+
+            <div class="skill">
+                <span><b>JavaScript</b><b>Beginner</b></span>
+                <div class="skill-bar"><div class="skill-fill" data-width="35%"></div></div>
+            </div>
+        </div>
+
+        <div class="skill-card">
+            <h3>Web Development</h3>
+
+            <div class="skill">
+                <span><b>HTML5</b><b>Beginner</b></span>
+                <div class="skill-bar"><div class="skill-fill" data-width="35%"></div></div>
+            </div>
+
+            <div class="skill">
+                <span><b>CSS3</b><b>Beginner</b></span>
+                <div class="skill-bar"><div class="skill-fill" data-width="35%"></div></div>
+            </div>
+        </div>
+
+        <div class="skill-card">
+            <h3>IoT & Embedded</h3>
+
+            <div class="skill">
+                <span><b>ESP32</b><b>Intermediate</b></span>
+                <div class="skill-bar"><div class="skill-fill" data-width="65%"></div></div>
+            </div>
+
+            <div class="skill">
+                <span><b>Arduino</b><b>Intermediate</b></span>
+                <div class="skill-bar"><div class="skill-fill" data-width="65%"></div></div>
+            </div>
+
+            <div class="skill">
+                <span><b>Sensor Integration</b><b>Advanced</b></span>
+                <div class="skill-bar"><div class="skill-fill" data-width="90%"></div></div>
+            </div>
+        </div>
+
+        <div class="skill-card">
+            <h3>MS Office & Documentation</h3>
+
+            <div class="skill">
+                <span><b>MS Word</b><b>Advanced</b></span>
+                <div class="skill-bar"><div class="skill-fill" data-width="90%"></div></div>
+            </div>
+
+            <div class="skill">
+                <span><b>PowerPoint</b><b>Advanced</b></span>
+                <div class="skill-bar"><div class="skill-fill" data-width="90%"></div></div>
+            </div>
+
+            <div class="skill">
+                <span><b>MS Excel</b><b>Intermediate</b></span>
+                <div class="skill-bar"><div class="skill-fill" data-width="65%"></div></div>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<div class="divider"></div>
+
+<section id="projects" class="projects reveal">
+
+    <div class="section-header">
+        <h2>Projects</h2>
+        <p>Engineering and software solutions developed through hands-on learning.</p>
+    </div>
+
+    <div class="projects-grid">
+
+        <div class="project-card featured comic-panel">
+            <div class="project-tag">Featured Project</div>
+            <h3>SolarGuard</h3>
+            <p>
+                AI-powered solar monitoring platform delivering real-time energy
+                analytics and theft detection capabilities.
+            </p>
+            <div class="tech-stack">
+                <span>ESP32</span><span>IoT</span><span>Sensors</span><span>Web Dashboard</span>
+            </div>
+        </div>
+
+        <div class="project-card comic-panel">
+            <h3>Smart Solar Monitoring System</h3>
+            <p>
+                Cloud-connected monitoring solution tracking voltage, current,
+                power output and panel efficiency.
+            </p>
+            <div class="tech-stack">
+                <span>ESP32</span><span>INA219</span><span>Cloud</span><span>Monitoring</span>
+            </div>
+        </div>
+
+        <div class="project-card comic-panel">
+            <h3>Smart Waste Management System</h3>
+            <p>
+                IoT-enabled waste monitoring system improving collection
+                efficiency using smart sensing technology.
+            </p>
+            <div class="tech-stack">
+                <span>Arduino</span><span>Ultrasonic</span><span>IoT</span><span>Dashboard</span>
+            </div>
+        </div>
+
+        <div class="project-card comic-panel">
+            <h3>Advanced Calculator Application</h3>
+            <p>
+                Modern calculator application featuring voice input, responsive
+                design, and dark/light themes.
+            </p>
+            <div class="tech-stack">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Voice Input</span>
+            </div>
+            <div class="project-buttons">
+                <a href="https://arjun-1405.github.io/CodeAlpha_Calculator_Advanced/" target="_blank" rel="noopener" class="project-btn">Live Demo</a>
+                <a href="https://github.com/arjun-1405/CodeAlpha_Calculator_Advanced" target="_blank" rel="noopener" class="project-btn">GitHub</a>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<div class="divider"></div>
+
+<section id="journey" class="journey reveal">
+
+    <div class="section-header">
+        <h2>Career Journey</h2>
+        <p>My academic, professional and technical growth journey.</p>
+    </div>
+
+    <div class="timeline">
+
+        <div class="timeline-row top-row">
+
+            <div class="timeline-card small">
+                <div class="year">2023</div>
+                <h3>🎓 S.A Engineering College</h3>
+                <p>B.E Electrical & Electronics Engineering</p>
+            </div>
+
+            <div class="timeline-card medium">
+                <div class="year">2024</div>
+                <h3>🚆 Southern Railway</h3>
+                <p>Implant Training</p>
+                <p class="highlight-text">🎓 Coursera Certifications</p>
+            </div>
+
+            <div class="timeline-card large">
+                <div class="year">2025</div>
+                <h3>🏭 LG Electronics</h3>
+                <p>Electrical Engineering Internship</p>
+                <p class="highlight-text">📊 MATLAB Certifications</p>
+                <p class="highlight-text">💻 HP LIFE Certifications</p>
+            </div>
+
+        </div>
+
+        <div class="timeline-row bottom-row">
+
+            <div class="timeline-card tiny">
+                <div class="year">2027</div>
+                <h3>🎯 Graduation</h3>
+                <p>Expected Graduation</p>
+            </div>
+
+            <div class="timeline-card large">
+                <div class="year">2026</div>
+                <h3>🚀 Smart Solar Monitoring System</h3>
+                <h3>♻ Smart Waste Management System</h3>
+                <p class="highlight-text">☕ Learning Java & Python Development</p>
+                <p>💻 Learning Front-End Development</p>
+                <div class="hackathon-tags">
+                    <span>🏆 XTARD 2.0</span>
+                    <span>🏆 Technoverse 2026</span>
+                    <span>🏆 Chemovate 2.0</span>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="certificates" class="certificates reveal">
+
+    <div class="section-header">
+        <h2>Certifications & Learning</h2>
+        <p>Click a card to open the full certificate gallery.</p>
+    </div>
+
+    <div class="cert-category-container">
+
+        <div class="cert-category" data-category="matlab" role="button" tabindex="0" aria-label="View MATLAB certificates">
+            <div class="cert-icon">📊</div>
+            <h3>MathWorks MATLAB</h3>
+            <h1>10+</h1>
+            <p>
+                MATLAB, Simulink, Machine Learning, Deep Learning, Data
+                Visualization, Finite Element Analysis and Core MATLAB Skills.
+            </p>
+            <span>MathWorks Training Services</span>
+            <span class="cert-view-btn">View Certificates →</span>
+        </div>
+
+        <div class="cert-category" data-category="hplife" role="button" tabindex="0" aria-label="View HP LIFE certificates">
+            <div class="cert-icon">💻</div>
+            <h3>HP LIFE</h3>
+            <h1>11+</h1>
+            <p>
+                Business Communication, Entrepreneurship, Digital Skills,
+                Leadership, Project Management and Workplace Readiness.
+            </p>
+            <span>HP Foundation</span>
+            <span class="cert-view-btn">View Certificates →</span>
+        </div>
+
+        <div class="cert-category" data-category="coursera" role="button" tabindex="0" aria-label="View Coursera certificates">
+            <div class="cert-icon">🎓</div>
+            <h3>Coursera</h3>
+            <h1>3+</h1>
+            <p>Professional courses from top universities and industry experts.</p>
+            <span>Coursera Learning Platform</span>
+            <span class="cert-view-btn">View Certificates →</span>
+        </div>
+
+    </div>
+
+    <div class="certificate-summary">
+        <div class="summary-card">
+            <h2>24+</h2>
+            <p>Total Certifications Earned</p>
+        </div>
+    </div>
+
+</section>
+
+<div class="divider"></div>
+
+<section id="contact" class="contact reveal">
+
+    <div class="section-header">
+        <h2>Contact</h2>
+        <p>Let's connect and build something meaningful.</p>
+    </div>
+
+    <div class="contact-card">
+
+        <h3>Arjun A</h3>
+        <p class="contact-role">Electrical & Electronics Engineering Student</p>
+
+        <div class="contact-badges">
+            <span>📍 Chennai</span>
+            <span>🎓 BE - EEE</span>
+            <span>📊 CGPA 7.76</span>
+        </div>
+
+        <div class="contact-info">
+            <p>📧 ajiarjun052@gmail.com</p>
+            <p>📱 +91 90809 57757</p>
+        </div>
+
+        <div class="contact-actions">
+            <a href="mailto:ajiarjun052@gmail.com" class="contact-btn">📧 Email Me</a>
+            <a href="https://github.com/arjun-1405" target="_blank" rel="noopener" class="contact-btn">💻 GitHub</a>
+            <a href="https://www.linkedin.com/in/arjun-a-04871b2a5" target="_blank" rel="noopener" class="contact-btn">💼 LinkedIn</a>
+            <a href="assets/resume/Arjun_Resume.pdf" target="_blank" download class="contact-btn contact-btn-primary">📄 Resume</a>
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+    <p class="footer-name">Arjun A</p>
+    <p class="footer-roles">
+        Electrical & Electronics Engineering Student • IoT Developer •
+        Embedded Systems Enthusiast • Software Engineering Aspirant
+    </p>
+    <p class="footer-copy">© 2026 Arjun A. All rights reserved.</p>
+</footer>
+
+<button id="backToTop" class="back-to-top" aria-label="Back to top">↑</button>
+
+<!-- ============ CERTIFICATE GALLERY MODAL ============ -->
+<div class="cert-modal-overlay" id="certModalOverlay">
+    <div class="cert-modal comic-panel" role="dialog" aria-modal="true" aria-labelledby="certModalTitle">
+
+        <button class="cert-modal-close" id="certModalClose" aria-label="Close certificate gallery">✕</button>
+
+        <div class="cert-modal-header">
+            <div>
+                <h3 id="certModalTitle">Category</h3>
+                <p id="certModalCount">0 Certificates</p>
+            </div>
+            <button class="cert-modal-download-all" id="certDownloadAll">⬇ Download All</button>
+        </div>
+
+        <div class="cert-modal-grid" id="certModalGrid"></div>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
