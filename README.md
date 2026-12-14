@@ -1,16 +1,20 @@
+# Arjun A — Portfolio
+
 ## UI/UX Pro Max plugin
 
-The portfolio repository includes an Astryx-style plugin marketplace manifest at
-`.agents/plugins/marketplace.json` for the upstream
-[UI UX Pro Max skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill).
+This repository exposes the upstream **UI UX Pro Max** plugin through
+`.agents/plugins/marketplace.json`. The marketplace entry uses the upstream
+`ui-ux-pro-max` plugin from
+[nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill),
+with the upstream publisher and plugin metadata (version 2.15.0).
 
-To install the plugin in a compatible Astryx agent environment, add this repository
-as a plugin source and install **ui-ux-pro-max** from the marketplace:
+### Install with Codex
+
+From a terminal, register this repository as a marketplace:
 
 ```bash
-git clone https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git
+codex plugin marketplace add arjun-1405/portfolio --ref main
 ```
 
-The marketplace entry tracks the upstream Claude marketplace metadata (currently
-version **2.15.0**). Consult the upstream README for environment-specific setup
-and usage instructions.
+Then open the ChatGPT desktop app's **Plugins Directory**, select the
+`ui-ux-pro-max-skill` marketplace, and install **UI UX Pro Max**.
